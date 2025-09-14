@@ -1,6 +1,6 @@
 // Sergio Jiménez / comisión 1 / 95898754
 // Nombre de la obra: "RESPIRACIÓN ÓPTICA"
-// Link video:
+// Link video: https://www.youtube.com/watch?v=4kKdnssLRuQ
 
 let img1;
 let distanciaX;
@@ -73,3 +73,4 @@ function keyPressed() {
     distanciaX = 400;
   }
 }
+
