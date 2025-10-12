@@ -1,7 +1,7 @@
 // Sergio Jimenez 95898754
 // Alexis Hurtado 96309172
-// Ruido de un trueno  de Ray Bradbury
-// Link de video: adasdasdadasdasdasddasdadasdasdasdasdsasdasdasd
+// Ruido de un trueno  de  Ray Bradbury
+// Link de video: https://www.youtube.com/watch?v=X-BOF3Syizg
 
 let pantalla = 0;
 
@@ -172,4 +172,5 @@ function mousePressed() {
     }
   }
 }
+
 
